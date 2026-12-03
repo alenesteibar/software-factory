@@ -5,7 +5,7 @@ require "fileutils"
 require "open3"
 require "tmpdir"
 
-RSpec.describe "factory/bin/check-paths" do
+RSpec.describe "bin/check-paths" do
   subject(:run) { Open3.capture3(script_path, *arguments, chdir: repo_dir) }
 
   let(:script_path) { File.expand_path("../../bin/check-paths", __dir__) }
@@ -92,7 +92,7 @@ RSpec.describe "factory/bin/check-paths" do
 
   context "when arguments are missing" do
     let(:arguments) { [] }
-    let(:expected_usage) { "usage: factory/bin/check-paths" }
+    let(:expected_usage) { "usage: bin/check-paths" }
 
     it "exits with 2 and prints usage to stderr" do
       expect(exit_code).to eq(2)
