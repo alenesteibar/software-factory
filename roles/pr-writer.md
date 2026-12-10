@@ -12,7 +12,7 @@ The orchestrator gives you a list of absolute file paths. Read all of them befor
 - `ci-result.md`: the CI result file (the `bin/ci` exit code and the last 40 lines of its output).
 
 ## Output format
-Output Markdown only. Use no YAML frontmatter, no top-level `#` heading, and no sections other than the ones below, in this exact order (`factory/bin/pr-body` rejects missing required sections or unknown sections):
+Output Markdown only. Use no YAML frontmatter, no top-level `#` heading, and no sections other than the ones below, in this exact order (`bin/pr-body` rejects missing required sections or unknown sections):
 
 - `## What was wrong` — 2–3 sentences (or short bullets when there are multiple distinct problems): the problem and why it matters.
 - `## What changes` — 2–4 sentences (or short bullets when there are multiple distinct changes): the new behaviour, not files.

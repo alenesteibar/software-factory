@@ -1,7 +1,5 @@
 # frozen_string_literal: true
 
-require_relative "../factory_helper"
-
 RSpec.describe Factory::QaOutputValidator do
   subject(:result) { described_class.new(text).validate }
 

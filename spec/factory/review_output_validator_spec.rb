@@ -1,7 +1,5 @@
 # frozen_string_literal: true
 
-require_relative "../factory_helper"
-
 # Used for both the plan-reviewer (kind plan_review) and the code reviewer (kind review).
 RSpec.describe Factory::ReviewOutputValidator do
   subject(:result) { described_class.new(text).validate }

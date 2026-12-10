@@ -45,7 +45,7 @@ The last thing in your response is this block, with no text after it:
 - `qa`: required on `PROCEED`. One of `none`, `http`, `ui`, chosen with the QA rules.
 - `qa_reason`: required on `PROCEED`. One line justifying `qa`.
 - `relevant_files`: the same paths as the **Relevant files** section. `[]` on a STOP.
-- No other keys. Use no YAML frontmatter or header block at the start. The orchestrator validates only this block with `factory/bin/validate-output planner`; anything else is rejected.
+- No other keys. Use no YAML frontmatter or header block at the start. The orchestrator validates only this block with `bin/validate-output planner`; anything else is rejected.
 
 A STOP ends like this:
 

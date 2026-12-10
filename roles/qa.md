@@ -33,4 +33,4 @@ Analyse first, decide after: describe what you ran in short markdown, including 
 
 - `result`: `PASS` only if every check passed, `FAIL` if at least one did not.
 - `checks`: at least one. Every item has exactly `id` (`C1`, `C2`, ... in order), `name`, `expected`, `actual` (non-empty strings) and `passed` (`true` or `false`). Cover every acceptance criterion, including those the notes missed.
-- No other keys. Use no YAML frontmatter or header block at the start. The orchestrator validates only this block with `factory/bin/validate-output qa`; a missing, malformed or contradictory block stops the run.
+- No other keys. Use no YAML frontmatter or header block at the start. The orchestrator validates only this block with `bin/validate-output qa`; a missing, malformed or contradictory block stops the run.

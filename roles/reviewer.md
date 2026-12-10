@@ -55,4 +55,4 @@ Analyse first, decide after: write your findings in short markdown, then end the
 
 - `verdict`: `APPROVED` when there are no `blocking` issues (suggestions may still be listed), `CHANGES_REQUESTED` when at least one exists.
 - `issues`: every item has exactly `id` (`I1`, `I2`, ... in order), `severity` (`blocking` or `suggestion`), `location` (`file:line`) and `problem` (one or two sentences). Use `[]` when there is nothing to report.
-- No other keys. Use no YAML frontmatter or header block at the start. The orchestrator validates only this block with `factory/bin/validate-output review`; a missing, malformed or contradictory block stops the run.
+- No other keys. Use no YAML frontmatter or header block at the start. The orchestrator validates only this block with `bin/validate-output review`; a missing, malformed or contradictory block stops the run.

@@ -1,6 +1,5 @@
 # frozen_string_literal: true
 
-require_relative "../factory_helper"
 require "fileutils"
 require "tmpdir"
 
