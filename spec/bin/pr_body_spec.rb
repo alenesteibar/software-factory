@@ -1,11 +1,10 @@
 # frozen_string_literal: true
 
-require_relative "../factory_helper"
 require "fileutils"
 require "open3"
 require "tmpdir"
 
-RSpec.describe "factory/bin/pr-body" do
+RSpec.describe "bin/pr-body" do
   subject(:run) { Open3.capture3(script_path, *arguments) }
 
   let(:script_path) { File.expand_path("../../bin/pr-body", __dir__) }

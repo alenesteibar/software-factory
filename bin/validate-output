@@ -1,7 +1,7 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# Usage: factory/bin/validate-output <planner|plan_review|review|qa> <step folder>/output.md
+# Usage: bin/validate-output <planner|plan_review|review|qa> <step folder>/output.md
 # Reads the last ```json block of the agent output, writes {"decision", "errors", "output"} to
 # output.json in the same step folder, prints the same JSON and exits 0 = continue, 1 = stop or changes requested,
 # 2 = invalid output.
@@ -14,7 +14,7 @@ REJECTED_EXIT_CODE = 1
 INVALID_EXIT_CODE = 2
 OUTPUT_FILE = "output.md"
 DECISION_FILE = "output.json"
-USAGE = "usage: factory/bin/validate-output <#{Factory::OUTPUT_VALIDATORS.keys.join('|')}> <step folder>/#{OUTPUT_FILE}"
+USAGE = "usage: bin/validate-output <#{Factory::OUTPUT_VALIDATORS.keys.join('|')}> <step folder>/#{OUTPUT_FILE}"
 
 def exit_code_for(result)
   return PROCEED_EXIT_CODE if result.proceed?

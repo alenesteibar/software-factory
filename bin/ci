@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Single CI entry point: runs the full test suite.
+set -euo pipefail
+
+bundle exec rspec

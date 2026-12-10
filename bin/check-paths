@@ -1,8 +1,8 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# Usage: factory/bin/check-paths <run dir> [--allow-protected]
-# Checks git diff from <run dir>/base-sha...HEAD against factory/config.yml.
+# Usage: bin/check-paths <run dir> [--allow-protected]
+# Checks git diff from <run dir>/base-sha...HEAD against config.yml.
 # Prints matching protected paths to stdout (one per line).
 # Exits 0 = no protected path touched, 1 = protected paths touched (allowed),
 # 2 = never_allowed path touched, protected path without --allow-protected, or invalid config/args.
@@ -11,7 +11,7 @@ require_relative "../lib/factory"
 
 INVALID_EXIT_CODE = 2
 ALLOW_FLAG = "--allow-protected"
-USAGE = "usage: factory/bin/check-paths <run dir> [#{ALLOW_FLAG}]"
+USAGE = "usage: bin/check-paths <run dir> [#{ALLOW_FLAG}]"
 
 allow_protected = ARGV.include?(ALLOW_FLAG)
 args = ARGV.reject { |arg| arg == ALLOW_FLAG }
